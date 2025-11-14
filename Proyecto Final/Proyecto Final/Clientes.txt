@@ -1,0 +1,7 @@
+Lista Clientes
+El cliente se encuentra en el nodo:1
+
+El nombre del cliente es: Juan
+La frecuencia del cliente es: Frecuente
+El ID del cliente es: 1
+

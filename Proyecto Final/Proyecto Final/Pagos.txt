@@ -1,0 +1,11 @@
+Lista Pagos
+El pago se encuentra en el nodo:1
+
+El nombre de la persona que realizo el pago es: juan
+La cantidad pagada es de: 1000
+El tipo de pago es: efectivo
+Nombre del producto: leche
+Precio del producto: 1000
+Especificaciones del producto: agria
+ID del producto: 1
+
